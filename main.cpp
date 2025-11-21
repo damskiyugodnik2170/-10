@@ -75,10 +75,11 @@ int main() {
 			}
 			else {
 				cout << "\x1b[31m[ - ] Вы не угадали число!\x1b[0m" << endl;
+				chance--;
+				cout << endl;
 			}
 
-			chance--;
-			cout << endl;
+			
 		}
 
 		if (wins == 3) {
